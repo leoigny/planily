@@ -1,8 +1,7 @@
-# AI Agent & Documentation
+# AI Agent Rules (not for git)
 .agent/
 .junie/
 .cursorrules
-docs/
 
 # Dependencies
 node_modules/
