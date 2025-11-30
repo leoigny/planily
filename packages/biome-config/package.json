@@ -1,0 +1,6 @@
+{
+    "name": "@planily/biome-config",
+    "version": "0.1.0",
+    "private": true,
+    "description": "Shared Biome configuration for Planily monorepo"
+}

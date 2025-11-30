@@ -1,0 +1,28 @@
+{
+  "name": "planily",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Family productivity app - second brain for tasks, notes, and collaboration",
+  "scripts": {
+    "dev:mobile": "pnpm --filter @planily/mobile dev",
+    "dev:web": "pnpm --filter @planily/web dev",
+    "build:mobile": "pnpm --filter @planily/mobile build",
+    "build:web": "pnpm --filter @planily/web build",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "pnpm -r lint",
+    "lint:fix": "pnpm -r lint:fix",
+    "test": "pnpm -r test",
+    "test:all": "pnpm test",
+    "db:migrate": "pnpm --filter @planily/database migrate",
+    "db:types": "pnpm --filter @planily/database generate-types"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.4",
+    "typescript": "^5.6.3"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "packageManager": "pnpm@9.14.4"
+}
